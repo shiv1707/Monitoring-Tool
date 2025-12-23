@@ -1,0 +1,36 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+starlette
+pydantic
+pydantic-settings
+pydantic-core
+
+# Azure SDKs
+azure-identity
+azure-mgmt-resource
+azure-mgmt-resourcegraph
+azure-mgmt-monitor
+azure-mgmt-compute
+azure-mgmt-web
+azure-storage-blob
+azure-eventhub
+azure-monitor-query
+azure-search-documents
+azure-cognitiveservices-speech
+
+# Database
+asyncpg
+sqlalchemy
+
+# AI/ML
+openai
+
+# Monitoring
+opencensus-ext-azure
+
+# Utilities
+python-dotenv
+python-multipart
+requests
+aiofiles
